@@ -42,7 +42,7 @@ Logimm adalah sebuah website yang digunakan untuk mengorganisir kelas-kelas yang
 Aplikasi dapat diakses langsung melalui [link ini](https://logimm.up.railway.app). Gunakan akun admin dengan username: `admin@ski.sch.id` dan password: `password123` untuk login.
 
 ## Prasyarat
-- PHP versi >= 8.5
+- PHP versi >= 8.4
 - Visual Studio Code
 - Laragon versi terbaru
 
@@ -85,7 +85,7 @@ Aplikasi dapat diakses langsung melalui [link ini](https://logimm.up.railway.app
 5. Setelah semua sudah selesai, masuk ke dalam folder proyek (gunakan command `code .`), terus copy-paste file `.env.example` dan ganti namanya menjadi `.env`.<br>
 6. Setelah membuat file baru tersebut, pindah kembali ke terminal dan gunakan command `php artisan key:generate` & `php artisan migrate`. Apabila command `php artisan migrate` menanyakan apakah ingin membuat database baru, respon dengan `yes`.<br>
 7. Setelah database sudah dibuat, jalankan command `php artisan storage:link` dan `composer run dev` dan tekan link dengan label APP_URL.<br>
-8. Login masuk ke akun admin dengan username: `admin@ski.sch.id` dan password: `password123`.
+8. Login masuk ke akun admin dengan username: `admin@ski.sch.id` dan password: `password123`. (Akun ini sudah diseed menggunakan seeder)
 9. Selesai. :D
 </details>
 
@@ -197,23 +197,49 @@ Aplikasi dapat diakses langsung melalui [link ini](https://logimm.up.railway.app
 
 ## Teknologi
 
-<b>-- Front-end Library --</b> <br>
+<details>
+   <summary>Front-end</summary>
+    
+<b>-- Framework CSS --</b> <br>
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?logo=tailwind-css&logoColor=white)
+
+<b>-- Library JS --</b> <br>
 ![Anime.js](https://img.shields.io/badge/Anime.js-FF2D55?style=flat&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsEAAA7BAbiRa+0AAAAZdEVYdFNvZnR3YXJlAFBhaW50Lk5FVCA1LjEuMTGKCBbOAAAAuGVYSWZJSSoACAAAAAUAGgEFAAEAAABKAAAAGwEFAAEAAABSAAAAKAEDAAEAAAACAAAAMQECABEAAABaAAAAaYcEAAEAAABsAAAAAAAAANl2AQDoAwAA2XYBAOgDAABQYWludC5ORVQgNS4xLjExAAADAACQBwAEAAAAMDIzMAGgAwABAAAAAQAAAAWgBAABAAAAlgAAAAAAAAACAAEAAgAEAAAAUjk4AAIABwAEAAAAMDEwMAAAAABZKX6wz+x41AAAAbxJREFUOE/FlE9IlFEUxc8LZ6E0IQqlm9lIm4jcCIEYrQIV/APujIh2YTujXUuFwEGwXLUJ0a2OC1v5B9GxghEkgqJW4oCSiIsBUZrg5+Z+w3tvJkgwOvAt7rnnnvfu++570v8AkAbSMV8LLiYSAO2SHku6J+mG0T8lbUqacc59jkpqA0gBWaDMn1E2TV1cH8DMFuPqWvh4BF2rrF+bZ6o5R3/iEbQMZCU9t/BE0rakXUklSb9N3yDp9sNP6lzar5S+KA25bCWSnZnX5g/gViDwADwY3YG7y9C5CvfXGIw1Aia9jkY8fgB4B8wBb4AM0AL0AiumnwjMPuQ3HFDwDL8Bs8Ar4L3lvlruqbfYtHGFwNDmbM8zfAlcB1KRLgO0efGC6feSOb3iFxgKzrkx59yhpAbgGTAOjEvqllSUpOPjkpOUiYslSVubQctvEx545O0a4BRotVwjsG982LIJkp/y2uOagCHgCTAM3PFyN4Ezq5msGHmCdksWgQ4gOA7gKtAH1FvcY/qyXdNq2HUC+AV8AdaBNSAPHNiOvtt3YNpwoH3Y1cuZ8G+QiyehChd8HKrM/v3zVQsXeWAvHedBNW9Pb9ocIgAAAABJRU5ErkJggg==)
 
-<b>-- Bridge Library --</b> <br>
+<b>-- Framework JS --</b> <br>
 ![Alpine.js](https://img.shields.io/badge/Alpine.js-ffffff?logo=alpinedotjs&logoColor=238BC0D0)
+
+</details>
+
+<details>
+   <summary>Full-stack</summary>
+
+<b>-- Framework --</b> <br>
 ![Livewire](https://img.shields.io/badge/Livewire-4e56a6?logo=livewire&logoColor=white)
+
+</details>
+
+<details>
+   <summary>Back-end</summary>
+    
+<b>-- Package First-party --</b> <br>
 ![Laravel-Socialite](https://img.shields.io/badge/Laravel--Socialite-f55247?logo=laravel&logoColor=white)
 
-<b>-- Back-end Framework --</b> <br>
+<b>-- Framework --</b> <br>
 ![Laravel](https://img.shields.io/badge/Laravel-f55247?logo=laravel&logoColor=white)
 
+</details>
+
+<details>
+   <summary>Lainnya</summary>
+    
 <b>-- UI/UX Design --</b> <br>
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 
 <b>-- Hosting --</b> <br>
 ![Railway](https://img.shields.io/badge/Railway-FFFFFF?style=flat&logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLW1pdGVybGltaXQ9IjIiPgogIDxwYXRoIGQ9Ik0yLjM2OCAyMTkuMDkzQTI2MC40ODYgMjYwLjQ4NiAwIDAwMCAyNDQuODY0aDM4OC45MDdhNDQuNjM1IDQ0LjYzNSAwIDAwLTUuMDM1LTcuMzgxYy02Ni40NzUtODUuODg4LTEwMi4yNS03OC40NDMtMTUzLjM4Ny04MC42NC0xNy4wNjYtLjY4My0yOC42NS0uOTgyLTk2LjUzMy0uOTgyLTM2LjM1MiAwLTc1Ljg0LjEwNy0xMTQuMzI1LjIxNC00Ljk3MSAxMy40NC05Ljc3MSAyNi40NTMtMTIuMTE4IDM3LjA1NmgxOTkuMjk2djI1Ljk2MkgyLjM0N2guMDIxem0zODkuNTkgNTEuNzU1SC4yMTNjLjQyNyA2LjkzMyAxLjA2NyAxMy43NiAyLjAwNiAyMC41MDFoMzYxLjY4NWMxNi4xMjggMCAyNS4xNTItOS4xNTIgMjguMDc1LTIwLjQ4bC0uMDIxLS4wMnpNMjIuNTA3IDM2Mi4xNTVTODIuNDUzIDUwOS4zOTggMjU1LjcyMyA1MTJjMTAzLjU1MiAwIDE5Mi41MzMtNjEuNTA0IDIzMi45Ni0xNDkuODQ1SDIyLjUwN3oiPjwvcGF0aD4KICA8cGF0aCBkPSJNMjU1LjcyMyAwQzE2MCAwIDc2LjY1IDUyLjU4NyAzMi42NiAxMzAuMzA0YzM0LjM2OC0uMDY0IDEwMS4zMzQtLjEwNyAxMDEuMzM0LS4xMDdoLjAyMXYtLjAyYzc5LjE0NyAwIDgyLjA5LjM0IDk3LjU1Ny45OGw5LjYuMzYzYzMzLjMyMyAxLjExIDc0LjMyNiA0LjY5MyAxMDYuNTgyIDI5LjA5OSAxNy40OTMgMTMuMjI2IDQyLjc3MyA0Mi40NTMgNTcuODU2IDYzLjI1MyAxMy45MyAxOS4yNDMgMTcuOTIgNDEuMzg3IDguNDQ4IDYyLjU5Mi04LjcwNCAxOS40NzctMjcuNDU2IDMxLjEwNC01MC4xNzYgMzEuMTA0SDguMzJzMi4xMzMgOC45NiA1LjI5IDE4Ljg4aDQ4NS4zMzRjOC42MTktMjUuOTIgMTIuOTkyLTUzLjAzNSAxMy4wMTQtODAuMzQxQzUxMiAxMTQuNjY3IDM5Ny4yOSAwIDI1NS43NDQgMGgtLjAyMXoiPjwvcGF0aD4KPC9zdmc+Cg==)
+
+</details>
 
 ## Kontributor
 
@@ -240,6 +266,7 @@ Didistribusikan di bawah Lisensi MIT. Lihat [`LICENSE`](./LICENSE) untuk informa
 
 - Deploy aplikasi menggunakan service Railway
 - Perbaiki Dependencies Laravel Socialite
+- Pembaruan README
 </details>
 
 ### 20/11/2026 - 1.0.0
@@ -247,8 +274,8 @@ Didistribusikan di bawah Lisensi MIT. Lihat [`LICENSE`](./LICENSE) untuk informa
 <details>
 
 - Membuat back-end untuk halaman pendataan perlengkapan dan halaman pendataan SIM
-- Komponenisasi kode
-- Refactor & perbaikan kode
+- Komponenasi kode
+- Refaktor & perbaikan kode
 - Memperbarui bagian instalasi pada README
 - Memperbarui dependencies
 </details>
@@ -303,7 +330,7 @@ Didistribusikan di bawah Lisensi MIT. Lihat [`LICENSE`](./LICENSE) untuk informa
 <details>
 
 - Membuat halaman edit/tambah perlengkapan kelas
-- Membuat dummy data agar dapat diview
+- Membuat dummy data agar dapat ditampilkan
 - Memperbaiki class glass yang mengikuti scroll
 - Memperbaiki loading page lambat
 </details>
@@ -346,7 +373,7 @@ Didistribusikan di bawah Lisensi MIT. Lihat [`LICENSE`](./LICENSE) untuk informa
 <details>
 
 - Membuat loading screen
-- Menyelesaikan view halaman agenda
+- Menyelesaikan tampilan halaman agenda
 - Perbaiki tombol kembali pada halaman admin registrasi
 - Added banner for README
 </details>
@@ -360,7 +387,7 @@ Didistribusikan di bawah Lisensi MIT. Lihat [`LICENSE`](./LICENSE) untuk informa
 
 <details>
 
-- Menyelesaikan view halaman admin registrasi
+- Menyelesaikan tampilan halaman admin registrasi
 - Memperbarui style gelas
 </details>
 
@@ -368,7 +395,7 @@ Didistribusikan di bawah Lisensi MIT. Lihat [`LICENSE`](./LICENSE) untuk informa
 
 <details>
 
-- Menyelesaikan view halaman login
+- Menyelesaikan tampilan halaman login
 - Membuat helper ikon
 - Membuat README baru
 </details>
