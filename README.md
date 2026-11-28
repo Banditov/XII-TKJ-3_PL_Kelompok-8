@@ -13,9 +13,9 @@
    <a href="https://github.com/Banditov/XII-TKJ-3_PL_Kelompok-8?tab=readme-ov-file#kontributor">
       <img src="https://img.shields.io/badge/Contributor-3-yellow">
    </a>
-   <!-- <a href="http://immaspark.page.gd">
-      <img src="https://img.shields.io/badge/Hosted Version-1.1.1-11164b">
-   </a> -->
+   <a href="https://logimm.up.railway.app">
+      <img src="https://img.shields.io/badge/Hosted Version-1.0.0-11164b">
+   </a>
 </div>
 
 ## Table of Contents
@@ -24,6 +24,7 @@
    <summary>Tekan untuk Buka</summary>
 
 - [Deskripsi](#deskripsi)
+- [Deployed](#deployed)
 - [Prasyarat](#prasyarat)
 - [Instalasi](#instalasi)
 - [Fitur Utama](#fitur-utama)
@@ -37,6 +38,8 @@
 ## Deskripsi
 Logimm adalah sebuah website yang digunakan untuk mengorganisir kelas-kelas yang terdapat di sekolah SMK Kristen Immanuel Pontianak agar siswa dapat berkomunikasi dengan lebih gampang dengan pihak sekolah. Website ini menyediakan fitur agenda per kelas, absensi siswa, daftar perlengkapan kelas, dan daftar siswa-siswa yang sudah memiliki SIM. Nama Logimm sendiri adalah gabungan dari Log yang merupakan catatan digital dan Immanuel untuk merepresentasikan nama sekolah.
 
+## Deployed
+Aplikasi dapat diakses langsung melalui [link ini](https://logimm.up.railway.app). Gunakan akun admin dengan username: `admin@ski.sch.id` dan password: `password123` untuk login.
 
 ## Prasyarat
 - PHP versi >= 8.5
@@ -208,7 +211,8 @@ Logimm adalah sebuah website yang digunakan untuk mengorganisir kelas-kelas yang
 <b>-- UI/UX Design --</b> <br>
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 
-<!-- <b>-- Hosting --</b> <br> -->
+<b>-- Hosting --</b> <br>
+![Railway](https://img.shields.io/badge/Railway-FFFFFF?style=flat&logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLW1pdGVybGltaXQ9IjIiPgogIDxwYXRoIGQ9Ik0yLjM2OCAyMTkuMDkzQTI2MC40ODYgMjYwLjQ4NiAwIDAwMCAyNDQuODY0aDM4OC45MDdhNDQuNjM1IDQ0LjYzNSAwIDAwLTUuMDM1LTcuMzgxYy02Ni40NzUtODUuODg4LTEwMi4yNS03OC40NDMtMTUzLjM4Ny04MC42NC0xNy4wNjYtLjY4My0yOC42NS0uOTgyLTk2LjUzMy0uOTgyLTM2LjM1MiAwLTc1Ljg0LjEwNy0xMTQuMzI1LjIxNC00Ljk3MSAxMy40NC05Ljc3MSAyNi40NTMtMTIuMTE4IDM3LjA1NmgxOTkuMjk2djI1Ljk2MkgyLjM0N2guMDIxem0zODkuNTkgNTEuNzU1SC4yMTNjLjQyNyA2LjkzMyAxLjA2NyAxMy43NiAyLjAwNiAyMC41MDFoMzYxLjY4NWMxNi4xMjggMCAyNS4xNTItOS4xNTIgMjguMDc1LTIwLjQ4bC0uMDIxLS4wMnpNMjIuNTA3IDM2Mi4xNTVTODIuNDUzIDUwOS4zOTggMjU1LjcyMyA1MTJjMTAzLjU1MiAwIDE5Mi41MzMtNjEuNTA0IDIzMi45Ni0xNDkuODQ1SDIyLjUwN3oiPjwvcGF0aD4KICA8cGF0aCBkPSJNMjU1LjcyMyAwQzE2MCAwIDc2LjY1IDUyLjU4NyAzMi42NiAxMzAuMzA0YzM0LjM2OC0uMDY0IDEwMS4zMzQtLjEwNyAxMDEuMzM0LS4xMDdoLjAyMXYtLjAyYzc5LjE0NyAwIDgyLjA5LjM0IDk3LjU1Ny45OGw5LjYuMzYzYzMzLjMyMyAxLjExIDc0LjMyNiA0LjY5MyAxMDYuNTgyIDI5LjA5OSAxNy40OTMgMTMuMjI2IDQyLjc3MyA0Mi40NTMgNTcuODU2IDYzLjI1MyAxMy45MyAxOS4yNDMgMTcuOTIgNDEuMzg3IDguNDQ4IDYyLjU5Mi04LjcwNCAxOS40NzctMjcuNDU2IDMxLjEwNC01MC4xNzYgMzEuMTA0SDguMzJzMi4xMzMgOC45NiA1LjI5IDE4Ljg4aDQ4NS4zMzRjOC42MTktMjUuOTIgMTIuOTkyLTUzLjAzNSAxMy4wMTQtODAuMzQxQzUxMiAxMTQuNjY3IDM5Ny4yOSAwIDI1NS43NDQgMGgtLjAyMXoiPjwvcGF0aD4KPC9zdmc+Cg==)
 
 ## Kontributor
 
@@ -228,6 +232,13 @@ Didistribusikan di bawah Lisensi MIT. Lihat [`LICENSE`](./LICENSE) untuk informa
 <details>
    <summary>November</summary>
 
+
+### 28/11/2026 - 1.0.0
+
+<details>
+
+- Deploy aplikasi menggunakan service Railway
+</details>
 
 ### 20/11/2026 - 1.0.0
 
@@ -388,3 +399,4 @@ Didistribusikan di bawah Lisensi MIT. Lihat [`LICENSE`](./LICENSE) untuk informa
 ## Link
 
 - [Figma](https://www.figma.com/design/sRRJEFI7uuZzOvflsmt41e/Logimm?node-id=0-1&t=52io9Yi9WMViL7xb-1)
+- [Deployed Web](https://logimm.up.railway.app)
