@@ -2,10 +2,10 @@
 <br>
 <div align="center">
    <a href="https://github.com/Banditov/XII-TKJ-3_PL_Kelompok-8?tab=readme-ov-file#changelog">
-      <img src="https://img.shields.io/badge/GitHub Version-1.0.0-red">
+      <img src="https://img.shields.io/badge/GitHub Version-1.0.1-red">
    </a>
    <a href="https://github.com/Banditov/XII-TKJ-3_PL_Kelompok-8?tab=readme-ov-file#changelog">
-      <img src="https://img.shields.io/badge/Latest Release-1.0.0-green">
+      <img src="https://img.shields.io/badge/Latest Release-1.0.1-green">
    </a><br>
    <a href="https://github.com/Banditov/XII-TKJ-3_PL_Kelompok-8/blob/main/LICENSE">
       <img src="https://img.shields.io/badge/License-MIT-blue.svg">
@@ -14,7 +14,7 @@
       <img src="https://img.shields.io/badge/Contributor-3-yellow">
    </a>
    <a href="https://logimm.up.railway.app">
-      <img src="https://img.shields.io/badge/Hosted Version-1.0.0-11164b">
+      <img src="https://img.shields.io/badge/Hosted Version-1.0.1-11164b">
    </a>
 </div>
 
@@ -204,6 +204,7 @@ Aplikasi dapat diakses langsung melalui [link ini](https://logimm.up.railway.app
 <b>-- Bridge Library --</b> <br>
 ![Alpine.js](https://img.shields.io/badge/Alpine.js-ffffff?logo=alpinedotjs&logoColor=238BC0D0)
 ![Livewire](https://img.shields.io/badge/Livewire-4e56a6?logo=livewire&logoColor=white)
+![Laravel-Socialite](https://img.shields.io/badge/Laravel--Socialite-f55247?logo=laravel&logoColor=white)
 
 <b>-- Back-end Framework --</b> <br>
 ![Laravel](https://img.shields.io/badge/Laravel-f55247?logo=laravel&logoColor=white)
@@ -233,11 +234,12 @@ Didistribusikan di bawah Lisensi MIT. Lihat [`LICENSE`](./LICENSE) untuk informa
    <summary>November</summary>
 
 
-### 28/11/2026 - 1.0.0
+### 28/11/2026 - 1.0.1
 
 <details>
 
 - Deploy aplikasi menggunakan service Railway
+- Perbaiki Dependencies Laravel Socialite
 </details>
 
 ### 20/11/2026 - 1.0.0
